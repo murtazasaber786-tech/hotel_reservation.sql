@@ -56,4 +56,5 @@ Both errors are expected, because they show that the protection works.
 
 ## Links
 
-- Video demonstration: [paste link here]
+- Video demonstration: https://youtu.be/8Myu1GjFXRY
+
